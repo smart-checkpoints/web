@@ -52,7 +52,13 @@ export default function Footer({ anchorBase = "" }: FooterProps) {
 
         <div className="mt-16 flex flex-col gap-4 border-t border-border pt-8 sm:flex-row sm:items-center sm:justify-between">
           <p className="font-mono text-xs text-text-dim">
-            &#169; {year} {site.copyrightHolder}
+            &#169; {year} {site.copyrightHolder} · Website by{" "}
+            <a
+              href="https://mohanadtarek.com"
+              className="whitespace-nowrap underline underline-offset-4 transition-colors duration-200 hover:text-cyan-dark"
+            >
+              Mohanad Tarek
+            </a>
           </p>
           <p className="font-mono text-xs text-text-dim">
             Released under the {site.license} License
